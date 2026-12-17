@@ -1,0 +1,35 @@
+---
+# cpp-gym 코드 스타일 (clang-format 12 이상)
+Language: Cpp
+BasedOnStyle: Google
+Standard: c++14
+
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+ColumnLimit: 100
+AccessModifierOffset: -4
+
+PointerAlignment: Left
+DerivePointerAlignment: false
+BreakBeforeBraces: Allman
+NamespaceIndentation: None
+FixNamespaceComments: true
+
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Never
+AllowShortLambdasOnASingleLine: Inline
+
+# include 순서: 대응 헤더 → 표준 라이브러리 → 외부 라이브러리 → 프로젝트 헤더
+SortIncludes: true
+IncludeBlocks: Regroup
+IncludeCategories:
+  - Regex: '^<[a-z_]+>$'
+    Priority: 1
+  - Regex: '^<.*>$'
+    Priority: 2
+  - Regex: '.*'
+    Priority: 3
+...

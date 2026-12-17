@@ -1,0 +1,6 @@
+---
+# 이 키워드는 const_cast·reinterpret_cast 사용이 과제이므로 "쓰지 마라" 경고를 끈다.
+# pro-type-vararg는 c_str() 줄을 va_list로 잘못 보는 오탐이라 함께 끈다. 나머지는 레포 설정을 따른다.
+InheritParentConfig: true
+Checks: '-cppcoreguidelines-pro-type-const-cast,-cppcoreguidelines-pro-type-reinterpret-cast,-cppcoreguidelines-pro-type-vararg'
+...

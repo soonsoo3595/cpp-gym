@@ -1,0 +1,5 @@
+---
+# 이 키워드는 bind 사용이 과제이므로 "bind 대신 람다" 경고를 끈다. 나머지는 레포 설정을 따른다.
+InheritParentConfig: true
+Checks: '-modernize-avoid-bind'
+...

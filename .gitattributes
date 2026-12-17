@@ -1,0 +1,5 @@
+# 저장소에는 LF로, Windows 스크립트(.ps1, .cmd)는 작업 폴더에서 CRLF로 둔다.
+* text=auto eol=lf
+*.ps1 text eol=crlf
+*.cmd text eol=crlf
+*.bat text eol=crlf
